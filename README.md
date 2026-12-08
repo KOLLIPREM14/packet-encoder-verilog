@@ -72,5 +72,5 @@ The parity is `00` because the total number of 1s across all bytes is even.
 - Xilinx Vivado
 
 ## Author
-
+**KOLLI PREM**
 [KOLLIPREM14](https://github.com/KOLLIPREM14)
